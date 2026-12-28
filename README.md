@@ -1,8 +1,10 @@
-# Hey, I'm Tarun 👋
+Hey, I'm Tarun 👋
 
-I'm a Support Engineer at **Red Hat** with 2.5+ years in the trenches of enterprise middleware and cloud-native infrastructure. I spend my days debugging production JBoss EAP deployments, untangling Kubernetes issues, and helping teams get OpenShift working the way it should.
+I'm a Software Maintainance Engineer at Red Hat, working with enterprise middleware, Kubernetes and cloud-native infrastructure. My experience includes troubleshooting complex production issues, supporting JBoss EAP deployments, resolving Kubernetes and OpenShift challenges, and helping enterprise customers maintain reliable application environments.
 
-I'm not just fixing tickets — I'm building things on the side, chasing certifications, and actively looking for **remote DevOps / Platform Engineering roles** where I can go deeper on automation and reliability engineering.
+Beyond my day-to-day responsibilities, I'm passionate about Cloud Engineering, DevOps, Platform Engineering and Site Reliability Engineering (SRE). I enjoy building hands-on projects around Kubernetes, GitOps, CI/CD and infrastructure automation, while continuously expanding my expertise in cloud-native technologies.
+
+I'm particularly interested in opportunities where I can combine my enterprise production troubleshooting experience with automation, platform engineering and reliability practices to build scalable and resilient systems.
 
 ---
 
